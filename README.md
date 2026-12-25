@@ -4,27 +4,27 @@
 
 Подключите телефон и компьютер к одной VPN-подписке и проверьте на своих устройствах, как открываются нужные сайты. У Khalopenyo есть бесплатный пробный период. Если доступ нужен только для Telegram, в боте можно получить отдельный бесплатный прокси.
 
-**[Попробовать VPN в Telegram](https://t.me/khalopenyo_bot)** · **[Как подключить прокси](https://khalopenyo.github.io/khalopenyo-vpn/telegram-proxy/)** · **[Сайт Khalopenyo](https://khalopenyo.github.io/khalopenyo-vpn/)**
+**[Попробовать VPN в Telegram](https://t.me/khalopenyo_bot?start=src_readme)** · **[Как подключить прокси](https://khalopenyo.github.io/khalopenyo-vpn/telegram-proxy/)** · **[Сайт Khalopenyo](https://khalopenyo.github.io/khalopenyo-vpn/)**
 
 ## Какой вариант выбрать
 
 | Что вы хотите подключить | Как это работает | С чего начать |
 | --- | --- | --- |
-| Сайты и приложения на телефоне или компьютере | Бот выдаёт личную ссылку VPN-подписки. Откройте её в Happ и выберите сервер. Срок пробного периода и цену продления покажет бот. | [Получить подписку для Happ](https://t.me/khalopenyo_bot) |
+| Сайты и приложения на телефоне или компьютере | Бот выдаёт личную ссылку VPN-подписки. Откройте её в Happ и выберите сервер. Срок пробного периода и цену продления покажет бот. | [Получить подписку для Happ](https://t.me/khalopenyo_bot?start=src_readme) |
 | Только Telegram | Бесплатный прокси включается в самом мессенджере. Отдельное VPN-приложение устанавливать не нужно. | [Подключить прокси для Telegram](https://khalopenyo.github.io/khalopenyo-vpn/telegram-proxy/) |
 
 <details>
 <summary>Открыть бота на телефоне по QR-коду</summary>
 
-Наведите камеру телефона на код и откройте **@khalopenyo_bot** в Telegram.
+Наведите камеру телефона на код и откройте **[@khalopenyo_bot](https://t.me/khalopenyo_bot?start=src_readme)** в Telegram.
 
-<img src="assets/bot-qr.png" width="172" height="172" alt="QR-код для перехода в Telegram-бот Khalopenyo Network">
+<img src="assets/readme-qr.png" width="172" height="172" alt="QR-код для перехода в Telegram-бот Khalopenyo Network">
 
 </details>
 
 ## Как добавить VPN-подписку в Happ
 
-1. **Получите ссылку.** Откройте бота, нажмите «Старт», активируйте доступный пробный период и скопируйте личную ссылку подписки. [Открыть бота Khalopenyo](https://t.me/khalopenyo_bot)
+1. **Получите ссылку.** Откройте бота, нажмите «Старт», активируйте доступный пробный период и скопируйте личную ссылку подписки. [Открыть бота Khalopenyo](https://t.me/khalopenyo_bot?start=src_readme)
 2. **Установите Happ Proxy Utility.** Выберите свою платформу на официальном сайте. Есть версии для Android, iPhone, Windows, macOS и Linux. [Скачать Happ](https://happ.info/ru/) · [Выбрать версию для своего устройства](https://khalopenyo.github.io/khalopenyo-vpn/happ/#devices)
 3. **Добавьте подписку.** В Happ нажмите **+**, выберите **Из буфера обмена**, затем выберите сервер и включите соединение. [Инструкция по настройке Happ](https://khalopenyo.github.io/khalopenyo-vpn/happ/)
 
@@ -40,4 +40,4 @@
 
 ## Как пригласить друга
 
-Откройте «Партнёрка» в боте и скопируйте свою ссылку-приглашение. Можно также [поделиться этим руководством в Telegram](https://t.me/share/url?url=https%3A%2F%2Fgithub.com%2FKhalopenyo%2Fkhalopenyo-vpn). Личную ссылку VPN-подписки сохраните для подключения своих устройств. [Открыть бота](https://t.me/khalopenyo_bot)
+Откройте «Партнёрка» в боте и скопируйте свою ссылку-приглашение. Можно также [поделиться этим руководством в Telegram](https://t.me/share/url?url=https%3A%2F%2Fgithub.com%2FKhalopenyo%2Fkhalopenyo-vpn). Личную ссылку VPN-подписки сохраните для подключения своих устройств. [Открыть бота](https://t.me/khalopenyo_bot?start=src_readme)
