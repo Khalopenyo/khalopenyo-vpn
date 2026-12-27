@@ -1,16 +1,16 @@
-<img align="right" src="assets/khalopenyo-mark.jpg" width="72" height="72" alt="Логотип Khalopenyo Network">
+[![Khalopenyo — VPN с перчинкой](assets/khalopenyo-cover.jpg)](https://khalopenyo.github.io/khalopenyo-vpn/)
 
-# Khalopenyo Network — VPN для Happ и бесплатный прокси для Telegram
+# Khalopenyo — VPN для Happ и бесплатный прокси для Telegram
 
-Подключите телефон и компьютер к одной VPN-подписке и проверьте на своих устройствах, как открываются нужные сайты. У Khalopenyo есть бесплатный пробный период. Если доступ нужен только для Telegram, в боте можно получить отдельный бесплатный прокси.
+Новым пользователям доступны **24 часа и 3 ГБ бесплатно на одном устройстве**. На стандартном тарифе одну подписку можно подключить к четырём устройствам. Если нужен только Telegram, получите в боте бесплатный прокси.
 
-**[Попробовать VPN в Telegram](https://t.me/khalopenyo_bot?start=src_readme)** · **[Как подключить прокси](https://khalopenyo.github.io/khalopenyo-vpn/telegram-proxy/)** · **[Сайт Khalopenyo](https://khalopenyo.github.io/khalopenyo-vpn/)**
+**[Попробовать VPN](https://t.me/khalopenyo_bot?start=src_readme)** · **[Личный кабинет](https://cabinet.khalapenyo.ru/account/)** · **[Настроить Happ](https://khalopenyo.github.io/khalopenyo-vpn/happ/)** · **[Подключить прокси](https://khalopenyo.github.io/khalopenyo-vpn/telegram-proxy/)** · **[Сайт Khalopenyo](https://khalopenyo.github.io/khalopenyo-vpn/)**
 
 ## Какой вариант выбрать
 
 | Что вы хотите подключить | Как это работает | С чего начать |
 | --- | --- | --- |
-| Сайты и приложения на телефоне или компьютере | Бот выдаёт личную ссылку VPN-подписки. Откройте её в Happ и выберите сервер. Срок пробного периода и цену продления покажет бот. | [Получить подписку для Happ](https://t.me/khalopenyo_bot?start=src_readme) |
+| Сайты и приложения на телефоне или компьютере | Бот выдаёт личную ссылку VPN-подписки. Откройте её в Happ и выберите сервер. Перед оплатой бот покажет итоговую цену. | [Получить подписку для Happ](https://t.me/khalopenyo_bot?start=src_readme) |
 | Только Telegram | Бесплатный прокси включается в самом мессенджере. Отдельное VPN-приложение устанавливать не нужно. | [Подключить прокси для Telegram](https://khalopenyo.github.io/khalopenyo-vpn/telegram-proxy/) |
 
 <details>
@@ -18,7 +18,7 @@
 
 Наведите камеру телефона на код и откройте **[@khalopenyo_bot](https://t.me/khalopenyo_bot?start=src_readme)** в Telegram.
 
-<img src="assets/readme-qr.png" width="172" height="172" alt="QR-код для перехода в Telegram-бот Khalopenyo Network">
+<img src="assets/readme-qr.png" width="172" height="172" alt="QR-код для перехода в Telegram-бот Khalopenyo">
 
 </details>
 
@@ -32,7 +32,7 @@
 
 ## Вопросы перед подключением
 
-**Можно ли подключить телефон и компьютер?** В описании Khalopenyo указано до четырёх устройств на одну подписку. Проверьте лимит своего тарифа и список привязанных устройств в разделе «Устройства» бота. [Управление подпиской и устройствами](https://t.me/KhalopenyoNetwork/36)
+**Можно ли подключить телефон и компьютер?** В стандартной подписке доступно до четырёх регистраций, а в пробной — одна. Проверьте лимит своего тарифа и список привязанных устройств в разделе «Устройства» бота. [Управление подпиской и устройствами](https://t.me/KhalopenyoNetwork/36)
 
 **Подходит ли Happ для обхода блокировок?** Happ направляет трафик через сервер из вашей подписки. В пробный период выберите локацию и проверьте нужный сайт в своей сети. Для YouTube и Google Gemini в канале описаны отдельные локации. [Сервер для YouTube](https://t.me/KhalopenyoNetwork/31) · [Сервер для Gemini](https://t.me/KhalopenyoNetwork/32)
 
